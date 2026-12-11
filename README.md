@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juan-gobira-17810610a/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge"></a>
-  <img src="./assets/sharingan.svg" height="28" alt="olho vermelho girando"><img src="https://komarev.com/ghpvc/?username=gobirudo&label=VISITAS&style=for-the-badge&color=ff2bd6">
+  <img src="./assets/sharingan.svg" height="28" alt="olho vermelho girando">
 </p>
 
 ---
