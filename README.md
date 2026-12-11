@@ -7,8 +7,6 @@
 <h2 align="center">Juan Gobira · Analista de Infraestrutura 🛠️ se aventurando em DevOps 🚀</h2>
 
 <p align="center">
-  <a href="https://dashgamer.gobirudo.online"><img src="https://img.shields.io/badge/Dashboard_Gamer-no_ar-ff2bd6?style=for-the-badge&logo=nginx&logoColor=white"></a>
-  <a href="https://blueprint.gobirudo.online"><img src="https://img.shields.io/badge/📘_Blueprint_DevOps-ver_o_passo_a_passo-ffd319?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/juan-gobira-17810610a/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge"></a>
 </p>
 
