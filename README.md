@@ -33,14 +33,31 @@ Agora estou **migrando pro mundo DevOps**: tudo que eu fazia clicando, quero ver
 
 ## 🏆 Conquistas
 
-<p align="center">
-  <a href="https://learn.microsoft.com/pt-br/users/juangobirabozeo-0097/transcript">
-    <img src="./conquistas.svg" alt="Certificações AZ-104, AZ-500, DP-900 e 5 Microsoft Applied Skills" width="100%">
-  </a>
-</p>
+<sub>Cada card abre a credencial oficial no Microsoft Learn.</sub>
+
+### 🎖️ Certificações
 
 <p align="center">
-  <a href="https://learn.microsoft.com/pt-br/users/juangobirabozeo-0097/transcript"><img src="https://img.shields.io/badge/Microsoft_Learn-ver_transcript_verificado-0078D4?style=for-the-badge"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/688EC1217C68ADA1?sharingId=47DCF69FA377F63F"><img src="./assets/az-104.svg" width="32%" alt="AZ-104 Azure Administrator Associate"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/D2E07BC1B4D3D0EB?sharingId=47DCF69FA377F63F"><img src="./assets/az-500.svg" width="32%" alt="AZ-500 Azure Security Engineer Associate"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/1E9CA75FB08A625?sharingId=47DCF69FA377F63F"><img src="./assets/az-305.svg" width="32%" alt="AZ-305 Azure Solutions Architect Expert"></a>
+</p>
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/53A3E8254D709BA7?sharingId=47DCF69FA377F63F"><img src="./assets/az-900.svg" width="27%" alt="AZ-900 Azure Fundamentals"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/F9C6E063AED041BB?sharingId=47DCF69FA377F63F"><img src="./assets/sc-900.svg" width="27%" alt="SC-900 Security, Compliance and Identity Fundamentals"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/793ED72EDC989745?sharingId=47DCF69FA377F63F"><img src="./assets/dp-900.svg" width="27%" alt="DP-900 Azure Data Fundamentals"></a>
+</p>
+
+### 🛠️ Microsoft Applied Skills
+
+<sub>Prova prática em laboratório real, sem múltipla escolha.</sub>
+
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/FE54B136D5A65ADA?sharingId=47DCF69FA377F63F"><img src="./assets/as-entra.svg" width="19%" alt="Applied Skill: Identidade e acesso com Microsoft Entra"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/94ED7FEA8B1E5872?sharingId=47DCF69FA377F63F"><img src="./assets/as-purview.svg" width="19%" alt="Applied Skill: Proteção de informações e DLP com Purview"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/C6FF52F9A84E9DCF?sharingId=47DCF69FA377F63F"><img src="./assets/as-adds.svg" width="19%" alt="Applied Skill: Administrar Active Directory Domain Services"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/C7A53E5EF74DEFA4?sharingId=47DCF69FA377F63F"><img src="./assets/as-storage.svg" width="19%" alt="Applied Skill: Armazenamento seguro Azure Files e Blob"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/9955C17232FC7EDE?sharingId=47DCF69FA377F63F"><img src="./assets/as-network.svg" width="19%" alt="Applied Skill: Acesso seguro com rede do Azure"></a>
 </p>
 
 ---
