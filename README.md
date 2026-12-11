@@ -12,8 +12,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AZ--104-Azure_Administrator-0078D4?style=flat-square">
-  <img src="https://img.shields.io/badge/AZ--500-Azure_Security_Engineer-5C2D91?style=flat-square">
   <img src="https://img.shields.io/badge/Inglês-intermediário-B22234?style=flat-square">
   <img src="https://img.shields.io/badge/Francês-intermediário-0055A4?style=flat-square">
 </p>
@@ -30,6 +28,20 @@ Agora estou **migrando pro mundo DevOps**: tudo que eu fazia clicando, quero ver
 - 🤘 **Rock** no fone enquanto o playbook roda.
 - 🛹 **Skate**: cai, levanta, tenta de novo. Igual pipeline vermelho.
 - 🍥 **Anime** pra recarregar o mana depois de um deploy de sexta.
+
+---
+
+## 🏆 Conquistas
+
+<p align="center">
+  <a href="https://learn.microsoft.com/pt-br/users/juangobirabozeo-0097/transcript">
+    <img src="./conquistas.svg" alt="Certificações AZ-104, AZ-500, DP-900 e 5 Microsoft Applied Skills" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://learn.microsoft.com/pt-br/users/juangobirabozeo-0097/transcript"><img src="https://img.shields.io/badge/Microsoft_Learn-ver_transcript_verificado-0078D4?style=for-the-badge"></a>
+</p>
 
 ---
 
