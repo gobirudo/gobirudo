@@ -33,7 +33,7 @@ Agora estou **migrando pro mundo DevOps**: tudo que eu fazia clicando, quero ver
 
 ## 🏆 Conquistas
 
-<sub>Cada card abre a credencial oficial no Microsoft Learn.</sub>
+<sub>Os cards da Microsoft abrem a credencial oficial no Microsoft Learn.</sub>
 
 ### 🎖️ Certificações
 
@@ -43,9 +43,10 @@ Agora estou **migrando pro mundo DevOps**: tudo que eu fazia clicando, quero ver
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/1E9CA75FB08A625?sharingId=47DCF69FA377F63F"><img src="./assets/az-305.svg" width="32%" alt="AZ-305 Azure Solutions Architect Expert"></a>
 </p>
 <p align="center">
-  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/53A3E8254D709BA7?sharingId=47DCF69FA377F63F"><img src="./assets/az-900.svg" width="27%" alt="AZ-900 Azure Fundamentals"></a>
-  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/F9C6E063AED041BB?sharingId=47DCF69FA377F63F"><img src="./assets/sc-900.svg" width="27%" alt="SC-900 Security, Compliance and Identity Fundamentals"></a>
-  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/793ED72EDC989745?sharingId=47DCF69FA377F63F"><img src="./assets/dp-900.svg" width="27%" alt="DP-900 Azure Data Fundamentals"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/53A3E8254D709BA7?sharingId=47DCF69FA377F63F"><img src="./assets/az-900.svg" width="24%" alt="AZ-900 Azure Fundamentals"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/F9C6E063AED041BB?sharingId=47DCF69FA377F63F"><img src="./assets/sc-900.svg" width="24%" alt="SC-900 Security, Compliance and Identity Fundamentals"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JuanGobiraBozeo-0097/793ED72EDC989745?sharingId=47DCF69FA377F63F"><img src="./assets/dp-900.svg" width="24%" alt="DP-900 Azure Data Fundamentals"></a>
+  <img src="./assets/trend.svg" width="24%" alt="Trend Vision One - Endpoint Security Advanced">
 </p>
 
 ### 🛠️ Microsoft Applied Skills
