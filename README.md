@@ -8,16 +8,14 @@
 
 <p align="center">
   <a href="https://dashgamer.gobirudo.online"><img src="https://img.shields.io/badge/Dashboard_Gamer-no_ar-ff2bd6?style=for-the-badge&logo=nginx&logoColor=white"></a>
-  <a href="https://diagrama.gobirudo.online"><img src="https://img.shields.io/badge/Arquitetura-ver_diagrama-00b8d9?style=for-the-badge&logo=letsencrypt&logoColor=white"></a>
-  <a href="https://github.com/gobirudo/gobirudo-games"><img src="https://img.shields.io/badge/GitHub-gobirudo--games-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
-  <!-- LINKEDIN: trocar SEU-USUARIO e descomentar
-  <a href="https://www.linkedin.com/in/SEU-USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge"></a>
-  -->
+  <a href="https://www.linkedin.com/in/juan-gobira-17810610a/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge"></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AZ--104-Azure_Administrator-0078D4?style=flat-square">
   <img src="https://img.shields.io/badge/AZ--500-Azure_Security_Engineer-5C2D91?style=flat-square">
+  <img src="https://img.shields.io/badge/Inglês-intermediário-B22234?style=flat-square">
+  <img src="https://img.shields.io/badge/Francês-intermediário-0055A4?style=flat-square">
 </p>
 
 ---
