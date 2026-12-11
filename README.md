@@ -1,18 +1,14 @@
-<img align="right" src="https://komarev.com/ghpvc/?username=gobirudo&label=VISITAS&style=for-the-badge&color=ff2bd6">
-
 <p align="center">
   <img src="./banner.svg" alt="Juan Gobira - Infra de dia, DevOps de madrugada" width="100%">
 </p>
 
-<h2 align="center">Juan Gobira · Analista de Infraestrutura 🛠️ se aventurando em DevOps 🚀</h2>
+<h2 align="center">Analista de Infraestrutura 🛠️ se aventurando em DevOps 🚀</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juan-gobira-17810610a/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge"></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Inglês-intermediário-B22234?style=flat-square">
-  <img src="https://img.shields.io/badge/Francês-intermediário-0055A4?style=flat-square">
+  <img src="https://img.shields.io/badge/Inglês-intermediário-B22234?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Francês-intermediário-0055A4?style=for-the-badge">
+  <img src="https://komarev.com/ghpvc/?username=gobirudo&label=VISITAS&style=for-the-badge&color=ff2bd6">
 </p>
 
 ---
