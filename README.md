@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://dashgamer.gobirudo.online"><img src="https://img.shields.io/badge/Dashboard_Gamer-no_ar-ff2bd6?style=for-the-badge&logo=nginx&logoColor=white"></a>
+  <a href="https://blueprint.gobirudo.online"><img src="https://img.shields.io/badge/📘_Blueprint_DevOps-ver_o_passo_a_passo-ffd319?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/juan-gobira-17810610a/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge"></a>
 </p>
 
@@ -93,6 +94,8 @@ Agora estou **migrando pro mundo DevOps**: tudo que eu fazia clicando, quero ver
 
 Meu campo de treino: um ambiente montado do zero, com **DEV e PRD**, onde tudo sobe por código.
 
+📘 O passo a passo completo, do zero ao deploy, está no **[Blueprint DevOps](https://blueprint.gobirudo.online)**.
+
 ```mermaid
 flowchart LR
     U((🌐 Internet)) -->|HTTPS| E[EDGE<br/>Nginx + Let's Encrypt<br/>login Entra ID]
@@ -115,6 +118,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | 🃏 **Dashboard Gamer** | Minha coleção de jogos em cartas, com raridade e molduras | [dashgamer.gobirudo.online](https://dashgamer.gobirudo.online) |
 | 💰 **Finanças** | Controle financeiro com login Entra ID | [financas.gobirudo.online](https://financas.gobirudo.online) |
+| 📘 **Blueprint DevOps** | O guia que eu sigo pra montar o lab do zero | [blueprint.gobirudo.online](https://blueprint.gobirudo.online) |
 | 🗺️ **Diagrama** | A arquitetura do lab, desenhada | [diagrama.gobirudo.online](https://diagrama.gobirudo.online) |
 
 ---
