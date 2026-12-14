@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./banner.svg" alt="Juan Gobira - Infra de dia, DevOps de madrugada" width="100%">
+  <img src="./banner.svg" alt="Juan Gobira - Infra de dia, lab de madrugada" width="100%">
 </p>
 
-<h2 align="center">Analista de Infraestrutura 🛠️ se aventurando em DevOps 🚀</h2>
+<h2 align="center">Analista de Infraestrutura e Suporte 🛠️ Microsoft · Azure · M365</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juan-gobira-17810610a/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge"></a>
@@ -15,12 +15,12 @@
 
 Sou analista de infraestrutura com **4+ anos no ecossistema Microsoft**: AD, Entra ID, M365, GPO, virtualização e backup. Passei pelo suporte na **Caldic** e pela infra na **ZoomHolding**, segurando servidor, usuário e política no lugar.
 
-Agora estou **migrando pro mundo DevOps**: tudo que eu fazia clicando, quero ver virando código, pipeline e deploy automático.
+Nas horas vagas estou **me aventurando em DevOps**: montei um lab do zero, com apoio de IA, pra aprender na prática a automatizar o que eu fazia clicando.
 
 - 🎮 **Gamer** de carteirinha. Criei até um site pra minha coleção: o [Dashboard Gamer](https://dashgamer.gobirudo.online).
 - 🤘 **Rock** no fone enquanto o playbook roda.
-- 🛹 **Skate**: cai, levanta, tenta de novo. Igual pipeline vermelho.
-- 🍥 **Anime** pra recarregar o mana depois de um deploy de sexta.
+- 🛹 **Skate**: cai, levanta, tenta de novo. Igual servidor que não sobe de primeira.
+- 🍥 **Anime** pra recarregar o mana depois de uma janela de manutenção.
 
 ---
 
@@ -65,7 +65,7 @@ Agora estou **migrando pro mundo DevOps**: tudo que eu fazia clicando, quero ver
 | **Backup** | Veeam, Azure Blob Storage | Dado que volta quando o desastre chega |
 | **Automação** | PowerShell, Bash | Tarefa repetida vira script |
 | **Cloud** | Microsoft Azure (VNet, NSG, VMs, Entra ID) | Rede segmentada e acesso mínimo |
-| **DevOps** 🆕 | Ansible, Jenkins, Git, Nginx, Let's Encrypt | Servidor reconstruído por código, deploy por pipeline |
+| **DevOps** (estudando) 🆕 | Ansible, Jenkins, Git, Nginx, Let's Encrypt | Praticando no meu lab |
 
 <p align="left">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
@@ -82,9 +82,9 @@ Agora estou **migrando pro mundo DevOps**: tudo que eu fazia clicando, quero ver
 
 ---
 
-## 🔬 Laboratório DevOps no Azure
+## 🔬 Me aventurando em DevOps
 
-Meu campo de treino: um ambiente montado do zero, com **DEV e PRD**, onde tudo sobe por código.
+Meu campo de treino no Azure: um ambiente montado do zero, com **DEV e PRD**, pra aprender errando.
 
 📘 O passo a passo completo, do zero ao deploy, está no **[Blueprint DevOps](https://blueprint.gobirudo.online)**.
 
@@ -100,7 +100,7 @@ flowchart LR
 ```
 
 - ⚙️ **Ansible**: roles para cada serviço. Apagou a VM? Um playbook e ela volta igual.
-- 🔁 **Jenkins multibranch**: `develop` vai pro DEV, `main` vai pro PRD.
+- 🔁 **Jenkins**: a mudança passa pelo DEV antes de chegar no PRD.
 - 🔐 **Nginx + Let's Encrypt** na borda, com **login Entra ID** (oauth2-proxy) nas áreas restritas.
 - 💾 **Backup** do banco e dos arquivos para o **Azure Blob**.
 
